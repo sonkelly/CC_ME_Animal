@@ -1,0 +1,8 @@
+{
+  "engine": "cocos2d-html5",
+  "packages": "packages",
+  "description": "The sample of Cocos Creator for build & optimize & deploy,",
+  "version": "2.4.13",
+  "id": "3f8a596c-e2dc-4055-966d-91b86bfa5afd",
+  "isNew": false
+}
